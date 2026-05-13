@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Dev Pipeline"
+  short_description: "Ship production-ready software from idea to release."
+  default_prompt: "Use $software-dev-pipeline to turn this software idea into a production-ready build."
